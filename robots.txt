@@ -5,4 +5,4 @@ Disallow: /api/
 Disallow: /login
 Disallow: /auth
 
-Sitemap: https://linkhubpk.com/sitemap.xml
+Sitemap: https://linkhubpk.mooo.com/sitemap.xml
