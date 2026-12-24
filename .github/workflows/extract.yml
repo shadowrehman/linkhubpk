@@ -26,12 +26,14 @@ jobs:
           fi
           echo "Files: $(find /tmp/dist -type f | wc -l)"
           ls -la /tmp/dist
-          cat /tmp/dist/CNAME || true
+          grep -rlI "linkhubpk.mooo.com" /tmp/dist | xargs -r sed -i "s/linkhubpk\.mooo\.com/linkhub.mooo.com/g" || true
+          printf "linkhub.mooo.com\n" > /tmp/dist/CNAME
+          cat /tmp/dist/CNAME
           cp -a /tmp/dist/. .
           rm -f linkhubpk-dist.tar.gz
           rm -f .github/workflows/extract.yml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Deploy LinkHub dist to root"
+          git commit -m "Deploy LinkHub dist to root for linkhub.mooo.com"
           git push
