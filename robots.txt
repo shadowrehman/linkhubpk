@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /login
+Disallow: /auth
+
+Sitemap: https://linkhub.mooo.com/sitemap.xml
